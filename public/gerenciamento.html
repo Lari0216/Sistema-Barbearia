@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>BARBEARIA</h1>
+        <h2>GERENCIAMENTO DE AGENDAMENTOS</h2>
+
+        <a href="painel.html">VOLTAR A TELA DE LOGIN</a>
+        <hr>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>CADASTRAR AGENDAMENTO - POST</h2>
+
+            <input type="number" id="post-cliente" placeholder="ID DO CLIENTE">
+            <input type="number" id="post-barbeiro" placeholder="ID DO BARBEIRO">
+            <input type="number" id="post-servico" placeholder="ID DO SERVIÇO">
+
+            <label>Data:</label>
+            <input type="date" id="post-data">
+
+            <label>Horário:</label>
+            <input type="time" id="post-horario">
+
+            <button id="btnPost">CADASTRAR AGENDAMENTO</button>
+        </section>
+
+        <br>
+        <hr>
+        <br>
+
+        <section>
+            <h2>LISTAR AGENDAMENTOS - GET</h2>
+
+            <button id="btn-listar">LISTAR AGENDAMENTOS</button>
+
+            <pre id="lista"></pre>
+        </section>
+
+        <br>
+        <hr>
+        <br>
+
+        <section>
+            <h2>ATUALIZAR AGENDAMENTO - PUT</h2>
+
+            <input type="number" id="put-id" placeholder="ID DO AGENDAMENTO">
+
+            <input type="number" id="put-cliente" placeholder="ID DO CLIENTE">
+            <input type="number" id="put-barbeiro" placeholder="ID DO BARBEIRO">
+            <input type="number" id="put-servico" placeholder="ID DO SERVIÇO">
+
+            <label>Data:</label>
+            <input type="date" id="put-data">
+
+            <label>Horário:</label>
+            <input type="time" id="put-horario">
+
+            <button id="btnPut">ATUALIZAR AGENDAMENTO</button>
+        </section>
+
+        <br>
+        <hr>
+        <br>
+
+        <section>
+            <h2>DELETAR AGENDAMENTO - DELETE</h2>
+
+            <input type="number" id="delete-id" placeholder="ID DO AGENDAMENTO">
+
+            <button id="btn-apagar">DELETAR AGENDAMENTO</button>
+        </section>
+
+    </main>
+
+    <script src="gerenciamento.js"></script>
+</body>
+</html>

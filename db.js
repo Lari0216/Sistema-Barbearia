@@ -1,7 +1,7 @@
 import { Pool } from "pg"
 
 const pool = new Pool({
-    database: "sistemabarbearia", 
+    database: "sistema_barbearia", 
     user: "postgres", 
     host: "localhost", 
     port: 5432,
